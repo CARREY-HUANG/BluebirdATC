@@ -546,4 +546,59 @@ DESCRIPTION:中国国际航空 CA8383\n出发：2027-02-19 07:40（中国
  时间） PKX 北京大兴机场\n到达：2027-02-19 09:25（中国时间
  ） HRB 哈尔滨太平机场 T2
 END:VEVENT
+BEGIN:VEVENT
+UID:carrey-huang-prada-roermond-20270104@chatgpt-calendar
+DTSTAMP:20261212T224900Z
+DTSTART;TZID=Europe/Amsterdam:20270104T123000
+DTEND;TZID=Europe/Amsterdam:20270104T203000
+SUMMARY:Prada Roermond - Work
+LOCATION:Prada Outlet Roermond
+DESCRIPTION:Carrey Huang - scheduled work shift (breaks not deducted)
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:carrey-huang-prada-roermond-20270106@chatgpt-calendar
+DTSTAMP:20261212T224900Z
+DTSTART;TZID=Europe/Amsterdam:20270106T123000
+DTEND;TZID=Europe/Amsterdam:20270106T203000
+SUMMARY:Prada Roermond - Work
+LOCATION:Prada Outlet Roermond
+DESCRIPTION:Carrey Huang - scheduled work shift (breaks not deducted)
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:carrey-huang-prada-roermond-20270107@chatgpt-calendar
+DTSTAMP:20261212T224900Z
+DTSTART;TZID=Europe/Amsterdam:20270107T094500
+DTEND;TZID=Europe/Amsterdam:20270107T174500
+SUMMARY:Prada Roermond - Work
+LOCATION:Prada Outlet Roermond
+DESCRIPTION:Carrey Huang - scheduled work shift (breaks not deducted)
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:carrey-huang-prada-roermond-20270108@chatgpt-calendar
+DTSTAMP:20261212T224900Z
+DTSTART;TZID=Europe/Amsterdam:20270108T091500
+DTEND;TZID=Europe/Amsterdam:20270108T171500
+SUMMARY:Prada Roermond - Work
+LOCATION:Prada Outlet Roermond
+DESCRIPTION:Carrey Huang - scheduled work shift (breaks not deducted)
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:carrey-huang-prada-roermond-20270110@chatgpt-calendar
+DTSTAMP:20261212T224900Z
+DTSTART;TZID=Europe/Amsterdam:20270110T130000
+DTEND;TZID=Europe/Amsterdam:20270110T213000
+SUMMARY:Prada Roermond - Work
+LOCATION:Prada Outlet Roermond
+DESCRIPTION:Carrey Huang - scheduled work shift (breaks not deducted)
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
 END:VCALENDAR
