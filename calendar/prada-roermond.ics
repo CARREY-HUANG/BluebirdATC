@@ -799,4 +799,15 @@ DESCRIPTION:Carrey Huang - scheduled work shift (breaks not deducted)
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
+BEGIN:VEVENT
+UID:carrey-huang-prada-roermond-20270102@chatgpt-calendar
+DTSTAMP:20261218T141000Z
+DTSTART;TZID=Europe/Amsterdam:20270102T084500
+DTEND;TZID=Europe/Amsterdam:20270102T171500
+SUMMARY:Prada Roermond - Work
+LOCATION:Prada Outlet Roermond
+DESCRIPTION:Carrey Huang - confirmed shift\, supplied in chat on 2026-12-18
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
 END:VCALENDAR
