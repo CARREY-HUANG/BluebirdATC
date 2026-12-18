@@ -689,4 +689,114 @@ DESCRIPTION:Carrey Huang - scheduled work shift (breaks not deducted)
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
+BEGIN:VEVENT
+UID:carrey-huang-prada-roermond-20270119@chatgpt-calendar
+DTSTAMP:20261218T083600Z
+DTSTART;TZID=Europe/Amsterdam:20270119T094500
+DTEND;TZID=Europe/Amsterdam:20270119T174500
+SUMMARY:Prada Roermond - Work
+LOCATION:Prada Outlet Roermond
+DESCRIPTION:Carrey Huang - scheduled work shift (breaks not deducted)
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:carrey-huang-prada-roermond-20270120@chatgpt-calendar
+DTSTAMP:20261218T083600Z
+DTSTART;TZID=Europe/Amsterdam:20270120T123000
+DTEND;TZID=Europe/Amsterdam:20270120T203000
+SUMMARY:Prada Roermond - Work
+LOCATION:Prada Outlet Roermond
+DESCRIPTION:Carrey Huang - scheduled work shift (breaks not deducted)
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:carrey-huang-prada-roermond-20270121@chatgpt-calendar
+DTSTAMP:20261218T083600Z
+DTSTART;TZID=Europe/Amsterdam:20270121T123000
+DTEND;TZID=Europe/Amsterdam:20270121T203000
+SUMMARY:Prada Roermond - Work
+LOCATION:Prada Outlet Roermond
+DESCRIPTION:Carrey Huang - scheduled work shift (breaks not deducted)
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:carrey-huang-prada-roermond-20270122@chatgpt-calendar
+DTSTAMP:20261218T083600Z
+DTSTART;TZID=Europe/Amsterdam:20270122T123000
+DTEND;TZID=Europe/Amsterdam:20270122T203000
+SUMMARY:Prada Roermond - Work
+LOCATION:Prada Outlet Roermond
+DESCRIPTION:Carrey Huang - scheduled work shift (breaks not deducted)
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:carrey-huang-prada-roermond-20270124@chatgpt-calendar
+DTSTAMP:20261218T083600Z
+DTSTART;TZID=Europe/Amsterdam:20270124T130000
+DTEND;TZID=Europe/Amsterdam:20270124T213000
+SUMMARY:Prada Roermond - Work
+LOCATION:Prada Outlet Roermond
+DESCRIPTION:Carrey Huang - scheduled work shift (breaks not deducted)
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:carrey-huang-prada-roermond-20270125@chatgpt-calendar
+DTSTAMP:20261218T083600Z
+DTSTART;TZID=Europe/Amsterdam:20270125T094500
+DTEND;TZID=Europe/Amsterdam:20270125T174500
+SUMMARY:Prada Roermond - Work
+LOCATION:Prada Outlet Roermond
+DESCRIPTION:Carrey Huang - scheduled work shift (breaks not deducted)
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:carrey-huang-prada-roermond-20270127@chatgpt-calendar
+DTSTAMP:20261218T083600Z
+DTSTART;TZID=Europe/Amsterdam:20270127T123000
+DTEND;TZID=Europe/Amsterdam:20270127T203000
+SUMMARY:Prada Roermond - Work
+LOCATION:Prada Outlet Roermond
+DESCRIPTION:Carrey Huang - scheduled work shift (breaks not deducted)
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:carrey-huang-prada-roermond-20270128@chatgpt-calendar
+DTSTAMP:20261218T083600Z
+DTSTART;TZID=Europe/Amsterdam:20270128T123000
+DTEND;TZID=Europe/Amsterdam:20270128T203000
+SUMMARY:Prada Roermond - Work
+LOCATION:Prada Outlet Roermond
+DESCRIPTION:Carrey Huang - scheduled work shift (breaks not deducted)
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:carrey-huang-prada-roermond-20270129@chatgpt-calendar
+DTSTAMP:20261218T083600Z
+DTSTART;TZID=Europe/Amsterdam:20270129T091500
+DTEND;TZID=Europe/Amsterdam:20270129T171500
+SUMMARY:Prada Roermond - Work
+LOCATION:Prada Outlet Roermond
+DESCRIPTION:Carrey Huang - scheduled work shift (breaks not deducted)
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:carrey-huang-prada-roermond-20270130@chatgpt-calendar
+DTSTAMP:20261218T083600Z
+DTSTART;TZID=Europe/Amsterdam:20270130T130000
+DTEND;TZID=Europe/Amsterdam:20270130T213000
+SUMMARY:Prada Roermond - Work
+LOCATION:Prada Outlet Roermond
+DESCRIPTION:Carrey Huang - scheduled work shift (breaks not deducted)
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
 END:VCALENDAR
